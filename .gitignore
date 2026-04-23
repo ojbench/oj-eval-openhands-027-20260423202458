@@ -1,0 +1,13 @@
+build/
+**/*.o
+.vscode/
+.cache/
+.DS_Store
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+code
+attached_test
+scope_test
+ref_repo/
